@@ -1,0 +1,3 @@
+This project examines extreme rainfall events in the Cévennes region by analyzing historical data through various statistical techniques. We model monthly maximum rainfall using Extreme Value Theory (EVT) and implement a new algorithm to compute the Hill estimator.
+
+Additionally, a Generative Adversarial Network (GAN) is trained on the dataset to sample data from the same distribution; these results are then compared against a copula model fitted to the joint distribution of two rain stations. Finally, a Conditional GAN (cGAN), conditioned on station coordinates, is developed to extrapolate the model to any geographical location.
